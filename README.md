@@ -1,23 +1,25 @@
-![Michael A. Tolson — AWS security, Linux and local AI](./banner.svg)
+![Michael Tolson · Cloud, Security and AI](./banner.svg)
 
-I build tools for Linux desktops and self-hosted AI, and document how AWS security services work together.
+I build desktop tools for Linux and Windows, test how local AI systems handle private data, and document what I learn from cloud security labs.
 
-[Portfolio](https://miketolson.com) · [LinkedIn](https://www.linkedin.com/in/tolsonm/)
+[Explore my portfolio](https://miketolson.com/)
 
-## AWS security
+## Selected work
 
-**[01 · Monitor activity](https://github.com/Mtolson415/aws_secmon_stack)** — Follow account activity and configuration changes through CloudTrail, GuardDuty, AWS Config and Security Hub.
-
-**[02 · Respond to findings](https://github.com/Mtolson415/AWS_Incident_Response_Automation)** — Trace a security finding through EventBridge to a Lambda response.
-
-## Linux and GNOME
-
-| Project | What it does |
+| Project | What to explore |
 | --- | --- |
-| [G-Spaces](https://github.com/Mtolson415/gnome-session-restore-profiles) | Saves window layouts by display setup and restores them across GNOME workspaces. |
-| [G-Helper Quick Settings](https://github.com/Mtolson415/gnome-ghelper-quick-settings) | Puts performance controls in GNOME Quick Settings. |
-| [Secure Linux Printing](https://github.com/Mtolson415/secure-linux-printing) | Walks through configuring CUPS to authenticate a network printer over TLS. |
+| [G-Spaces](https://github.com/Mtolson415/gnome-session-restore-profiles) | Save and restore GNOME workspaces for different display setups. [Interactive gallery](https://mtolson415.github.io/gnome-session-restore-profiles/) |
+| [G-Helper Quick Settings](https://github.com/Mtolson415/gnome-ghelper-quick-settings) | Adjust ASUS laptop performance and charging limits from GNOME. [Interactive gallery](https://mtolson415.github.io/gnome-ghelper-quick-settings/) |
+| [Secure Linux Printing](https://github.com/Mtolson415/secure-linux-printing) | Follow a Fedora print job from certificate verification to a physical page on an Epson ET-8500. [Case study](https://github.com/Mtolson415/secure-linux-printing/blob/main/docs/case-study.md) |
+| [SimpleWhisper](https://github.com/Mtolson415/SimpleWhisper) | Dictate into a Windows text field using a floating microphone and local speech recognition. |
+| [AI Backend Engineering](https://github.com/Mtolson415/ai-backend-portfolio) | Inspect reference tools that limit which documents an assistant can retrieve and which files it can open. |
 
-## Local AI
+## Architecture notes
 
-**[AI Backend Engineering](https://github.com/Mtolson415/ai-backend-portfolio)** explores how to limit what an assistant can retrieve and which files it can access. **[SimpleWhisper](https://github.com/Mtolson415/SimpleWhisper)** brings local speech recognition to a floating Windows dictation toolbar.
+**AWS security** · Two design walkthroughs follow a finding from [monitoring](https://github.com/Mtolson415/aws_secmon_stack) to [incident response](https://github.com/Mtolson415/AWS_Incident_Response_Automation).
+
+**[Distributed Intelligence Operating System](https://github.com/Mtolson415/ultistack)** · My design for a local-first AI system that decides which tasks can use cloud models and verifies results locally.
+
+---
+
+[Michael Tolson](https://miketolson.com/) · [LinkedIn](https://www.linkedin.com/in/tolsonm)
